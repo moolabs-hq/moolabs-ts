@@ -1,0 +1,22 @@
+{
+  "name": "moolabs-ts",
+  "version": "0.4.1",
+  "description": "Moolabs TypeScript SDK (moolabs-ts)",
+  "license": "Apache-2.0",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "22.15.3",
+    "typescript": "5.7.3"
+  }
+}
